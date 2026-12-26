@@ -1479,10 +1479,10 @@
   resolved "https://registry.npmjs.org/@ramosdiego/ui/-/ui-0.0.10.tgz"
   integrity sha512-V4o+owVvgeVfKvj5oUobm1GyJO2VPKKtIwmGS/WlwPLXGvV470g6D8xUG8AHN6bM9EhALWUl8/QEiDMXwco0wQ==
 
-"@reservoir0x/client-sdk@^0.0.5":
-  version "0.0.5"
-  resolved "https://registry.yarnpkg.com/@reservoir0x/client-sdk/-/client-sdk-0.0.5.tgz#c8f5a9471d8a8f9d182fa981e51f615d20ffc36e"
-  integrity sha512-h7AycO7WxaJTnNorqAevqY5QZ6V6nFBZnuO3S7zB2UkSxrzhEW5dO9BD0ZOlNGwTehl5S2zwEQ9lD/yvDHKIiA==
+"@reservoir0x/client-sdk@^0.0.6":
+  version "0.0.6"
+  resolved "https://registry.yarnpkg.com/@reservoir0x/client-sdk/-/client-sdk-0.0.6.tgz#431c744ff3d0c0e641348a4b3d47afcd36b3da0b"
+  integrity sha512-nkMGUo2fGr+Lqk65xO1pp8OWVgnsTFn+o9Py3NpBecvNYBYaP6OwhUBmxL5CVh/YnlK8rtW1fxIUMgwlL+qerg==
   dependencies:
     ethers "^5.6.1"
 
@@ -4523,9 +4523,9 @@ slash@^3.0.0:
   integrity sha512-g9Q1haeby36OSStwb4ntCGGGaKsaVSjQ68fBxoQcutl5fS1vuY18H3wSt3jFyFtrkx+Kz0V1G85A4MyAdDMi2Q==
 
 source-map-js@^1.0.1:
-  version "1.0.1"
-  resolved "https://registry.npmjs.org/source-map-js/-/source-map-js-1.0.1.tgz"
-  integrity sha512-4+TN2b3tqOCd/kaGRJ/sTYA0tR0mdXx26ipdolxcwtJVqEnqNYvlCAt1q3ypy4QMlYus+Zh34RNtYLoq2oQ4IA==
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
+  integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
 source-map@^0.5.0:
   version "0.5.7"
