@@ -1479,10 +1479,10 @@
   resolved "https://registry.npmjs.org/@ramosdiego/ui/-/ui-0.0.10.tgz"
   integrity sha512-V4o+owVvgeVfKvj5oUobm1GyJO2VPKKtIwmGS/WlwPLXGvV470g6D8xUG8AHN6bM9EhALWUl8/QEiDMXwco0wQ==
 
-"@reservoir0x/client-sdk@^0.0.5":
-  version "0.0.5"
-  resolved "https://registry.yarnpkg.com/@reservoir0x/client-sdk/-/client-sdk-0.0.5.tgz#c8f5a9471d8a8f9d182fa981e51f615d20ffc36e"
-  integrity sha512-h7AycO7WxaJTnNorqAevqY5QZ6V6nFBZnuO3S7zB2UkSxrzhEW5dO9BD0ZOlNGwTehl5S2zwEQ9lD/yvDHKIiA==
+"@reservoir0x/client-sdk@^0.0.6":
+  version "0.0.6"
+  resolved "https://registry.yarnpkg.com/@reservoir0x/client-sdk/-/client-sdk-0.0.6.tgz#431c744ff3d0c0e641348a4b3d47afcd36b3da0b"
+  integrity sha512-nkMGUo2fGr+Lqk65xO1pp8OWVgnsTFn+o9Py3NpBecvNYBYaP6OwhUBmxL5CVh/YnlK8rtW1fxIUMgwlL+qerg==
   dependencies:
     ethers "^5.6.1"
 
@@ -3814,9 +3814,9 @@ ms@^2.1.1:
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
 
 nanoid@^3.1.30:
-  version "3.2.0"
-  resolved "https://registry.npmjs.org/nanoid/-/nanoid-3.2.0.tgz"
-  integrity sha512-fmsZYa9lpn69Ad5eDn7FMcnnSR+8R34W9qJEijxYhTbfOWzr22n1QxCMzXLK+ODyW2973V3Fux959iQoUxzUIA==
+  version "3.3.20"
+  resolved "https://registry.yarnpkg.com/nanoid/-/nanoid-3.3.20.tgz#dfd4444d85aa10111ef66ba85ed72e08ba0855d8"
+  integrity sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==
 
 natural-compare@^1.4.0:
   version "1.4.0"
